@@ -41,6 +41,14 @@ I believe in learning by building, making mistakes, and understanding things fro
 
 Every repository here represents a step forward in my learning journey.
 
+
+## 📊 GitHub Stats
+
+![Rishabh's GitHub stats](https://github-readme-stats.vercel.app/api?username=rishabh712sharma-dev&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh712sharma-dev&layout=compact&theme=github_dark&hide_border=true)
+
+
 ### 🤝 Let's Connect
 
 I'm always open to learning, collaborating, and connecting with fellow developers.
