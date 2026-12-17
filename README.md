@@ -65,15 +65,6 @@ I don't have everything figured out yet, but I enjoy the process of learning and
 
 ---
 
-### Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabh712sharma-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
 
 ### Beyond Coding
 
