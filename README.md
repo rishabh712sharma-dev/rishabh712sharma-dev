@@ -1,5 +1,8 @@
 # Hey, I'm Rishabh 👋
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&width=600&lines=AI+%26+ML+Student;Aspiring+Developer;Learning+Something+New+Every+Day;Building+Something+Extraordinary)](https://git.io/typing-svg)
+
+
 ### B.Tech AI & ML Student | Aspiring Developer | Lifelong Learner
 
 Welcome to my GitHub! 🚀
