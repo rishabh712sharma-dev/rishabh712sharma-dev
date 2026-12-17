@@ -1,58 +1,94 @@
-# Hey, I'm Rishabh 👋
+# Rishabh Sharma
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&width=600&lines=AI+%26+ML+Student;Aspiring+Developer;Learning+Something+New+Every+Day;Building+Something+Extraordinary)](https://git.io/typing-svg)
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+%26+ML+Undergraduate;Exploring+Software+Development;Learning+Machine+Learning;Building+Things+That+Interest+Me" />
 
-### B.Tech AI & ML Student | Aspiring Developer | Lifelong Learner
+<p>
+  <i>Curious about technology. Interested in ideas. Always learning.</i>
+</p>
 
-Welcome to my GitHub! 🚀
+</div>
 
-I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning. I enjoy exploring technology, understanding how things work, and turning ideas into practical projects.
+---
 
-I'm currently focused on strengthening my programming fundamentals, improving my problem-solving skills, and building projects that help me learn by doing.
+### About
 
-### 🌱 What I'm Currently Learning
+I'm a B.Tech student in Artificial Intelligence and Machine Learning at Maharishi University of Information Technology, Lucknow.
 
-- **Python** – Programming fundamentals and problem-solving.
-- **SQL** – Database concepts, queries, and real-world case studies.
-- **Data Structures & Algorithms** – Improving logical thinking and coding skills.
-- **AI & Machine Learning** – Exploring the fundamentals through theory and hands-on practice.
-- **Web Development** – Learning how to build interactive applications.
-- **Git & GitHub** – Version control and project collaboration.
+I enjoy understanding how things work, experimenting with technology and building small projects. Currently, I'm focusing on improving my programming fundamentals, learning more about machine learning and getting better at problem-solving.
 
-### 🛠️ Technologies & Tools
+I don't have everything figured out yet, but I enjoy the process of learning and building along the way.
 
-- Languages: Python, SQL, JavaScript
-- Web: HTML, CSS, React
-- Database: MySQL, MongoDB
-- Tools: Git, GitHub, VS Code
+- 🎓 B.Tech — Artificial Intelligence & Machine Learning
+- 🌱 Currently improving Python, SQL and DSA
+- 🤖 Exploring Machine Learning and AI applications
+- 💻 Interested in software and web development
+- 🚀 Working towards my first paid internship
+- 💡 Interested in startups and real-world problem-solving
 
-### 🎯 My Goals
+---
 
-- Build strong foundations in Computer Science.
-- Develop meaningful projects and solve real-world problems.
-- Explore AI, Machine Learning, and Software Development.
-- Contribute to open-source projects.
-- Prepare for my first internship.
+### Tech Stack
 
-### 📌 My Learning Philosophy
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,react,flask,mysql,mongodb,git,github,vscode&theme=dark" />
+</p>
 
-I believe in learning by building, making mistakes, and understanding things from the basics.
+---
 
-Every repository here represents a step forward in my learning journey.
+### Currently Exploring
 
+| Area | Focus |
+|---|---|
+| Python | Fundamentals and problem-solving |
+| SQL | Queries and database practice |
+| DSA | Logic and LeetCode problems |
+| Machine Learning | Concepts and implementation |
+| Git & GitHub | Version control and project management |
 
-## 📊 GitHub Stats
+---
 
-![Rishabh's GitHub stats](https://github-readme-stats.vercel.app/api?username=rishabh712sharma-dev&show_icons=true&theme=github_dark&hide_border=true)
+### GitHub Analytics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh712sharma-dev&layout=compact&theme=github_dark&hide_border=true)
+<div align="center">
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rishabh712sharma-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-### 🤝 Let's Connect
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh712sharma-dev&layout=compact&theme=tokyonight&hide_border=true" />
 
-I'm always open to learning, collaborating, and connecting with fellow developers.
+<br/>
 
-Thanks for stopping by! ⭐
+<img width="65%" src="https://streak-stats.demolab.com?user=rishabh712sharma-dev&theme=tokyonight&hide_border=true" />
 
-*Keep learning. Keep building. Keep growing.* 🚀
+</div>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabh712sharma-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+### Beyond Coding
+
+Apart from technology, I enjoy mystery and thriller series, exploring business ideas, reading about psychology and philosophy, and having conversations about life and human behaviour.
+
+There's always something new to explore.
+
+---
+
+<div align="center">
+
+### Thanks for stopping by!
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Learn+something+new.;Build+something+useful.;Repeat." />
+
+<img src="https://komarev.com/ghpvc/?username=rishabh712sharma-dev&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
+
+</div>
